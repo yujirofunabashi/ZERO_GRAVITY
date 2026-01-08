@@ -77,6 +77,11 @@ ZERO_GRAVITY は、用途に合わせて最適化された「特化型ブラン�
 | `feat/ai-local-privacy`     | **Privacy Hacker**   | ローカル LLM (Ollama), 外部通信遮断    |
 | `feat/ai-generative-media`  | **AI Artist**        | 画像/動画生成, ComfyUI, プロンプト管理 |
 | `feat/ai-voice-realtime`    | **Voice Operator**   | 音声対話, WebSocket, 低レイテンシ      |
+| `feat/web3-dapp`            | **Web3 Auditor**     | Solidity, スマートコントラクト, dApp   |
+| `feat/desktop-app`          | **OS Expert**        | Tauri, Electron, デスクトップアプリ    |
+| `feat/iot-embedded`         | **IoT Engineer**     | ESP32, C++, MQTT, 組み込み開発         |
+| `feat/indie-hacker-mvp`     | **MVP Entrepreneur** | Next.js, 爆速開発, スピード優先        |
+| `feat/cli-tool`             | **Unix Philosopher** | Rust, Go, CLI ツール, Unix 哲学        |
 
 ## Directory Structure
 
