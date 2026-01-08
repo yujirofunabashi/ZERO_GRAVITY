@@ -15,7 +15,7 @@
 **ZERO_GRAVITY** は、**GA-Workspace** (Google Antigravity Workspace) のメタフレームワーク・リポジトリです。
 本プロジェクトは、従来の開発プロセスの制約（重力）から解放された、新しい開発体験を提供するための実験的プラットフォームであり、次世代のエージェント駆動型開発の基盤となります。
 
-本ワークスペースは、**49以上の定義ファイル** から構成される高度なガバナンスモデルを内包しており、以下の「ゴールデントライアングル」を中心に自律的なプロジェクト運営を実現します：
+本ワークスペースは、**49 以上の定義ファイル** から構成される高度なガバナンスモデルを内包しており、以下の「ゴールデントライアングル」を中心に自律的なプロジェクト運営を実現します：
 
 1.  **Tech Stack Rule (`stack.md`)**: 技術選定の標準化
 2.  **Operational Rule (`ops.md`)**: 運用プロセスの規定
@@ -23,7 +23,7 @@
 
 ## Features
 
-GA-Workspaceは以下の原則に基づいて設計されています：
+GA-Workspace は以下の原則に基づいて設計されています：
 
 - **Recursive Composition (再帰的合成)**: ルールとワークフローの階層的な組み合わせにより、複雑なタスクを効率的に解決します。
 - **Rule-based Governance (ルール駆動ガバナンス)**: `.agent/rules` に定義されたポリシーに従い、エージェントが自律的に判断・行動します。
@@ -34,21 +34,36 @@ GA-Workspaceは以下の原則に基づいて設計されています：
 本リポジトリには、以下のルールとワークフローが事前設定されています。
 
 ### Rules (Governance)
-| Category | Files |
-|----------|-------|
-| **Meta** | `ga-workspace-definition`, `project-governance`, `meta-rule-creation` |
-| **System** | `stack`, `security-mandates`, `ops` |
-| **Development** | `type-safety`, `react-components`, `testing-standards` |
-| **Persona** | `character-rules-seira`, `japanese-rules` |
+
+| Category        | Files                                                                 |
+| --------------- | --------------------------------------------------------------------- |
+| **Meta**        | `ga-workspace-definition`, `project-governance`, `meta-rule-creation` |
+| **System**      | `stack`, `security-mandates`, `ops`                                   |
+| **Development** | `type-safety`, `react-components`, `testing-standards`                |
+| **Persona**     | `character-rules-seira`, `japanese-rules`                             |
 
 ### Workflows (Automation)
-| Category | Workflows |
-|----------|-----------|
-| **Setup & Core** | `/setup-ga-workspace`, `/create-repo-from-folder`, `/manage-agent-config` |
-| **Development** | `/create-feature`, `/bug-fix`, `/refactor-legacy`, `/build-app-simple` |
-| **Quality** | `/verify-code`, `/lint-check`, `/type-check`, `/run-tests`, `/security-scan` |
-| **Release** | `/create-release`, `/git-auto-commit`, `/generate-header-image` |
-| **Helper** | `/create-rule`, `/create-workflow`, `/generate-readme`, `/generate-unit-tests` |
+
+| Category         | Workflows                                                                      |
+| ---------------- | ------------------------------------------------------------------------------ |
+| **Setup & Core** | `/setup-ga-workspace`, `/create-repo-from-folder`, `/manage-agent-config`      |
+| **Development**  | `/create-feature`, `/bug-fix`, `/refactor-legacy`, `/build-app-simple`         |
+| **Quality**      | `/verify-code`, `/lint-check`, `/type-check`, `/run-tests`, `/security-scan`   |
+| **Release**      | `/create-release`, `/git-auto-commit`, `/generate-header-image`                |
+| **Helper**       | `/create-rule`, `/create-workflow`, `/generate-readme`, `/generate-unit-tests` |
+
+### Specialized Branches (Pro Modes)
+
+ZERO_GRAVITY は、用途に合わせて最適化された「特化型ブランチ」を提供しています。
+ブランチを切り替えるだけで、専門家の一存（人格・ルール・ワークフロー）を瞬時にロードできます。
+
+| Branch Name         | Persona             | Focus Area                             |
+| ------------------- | ------------------- | -------------------------------------- |
+| `main`              | **General**         | 汎用的な開発基盤                       |
+| `feat/data-science` | **Data Analyst**    | Python, Pandas, 可視化, インサイト抽出 |
+| `feat/writer`       | **Editor in Chief** | テクニカルライティング, SEO, 記事構成  |
+| `feat/infra-sec`    | **Security Eng.**   | Terraform, Docker, 脆弱性監査, IaC     |
+| `feat/web-stack`    | **Web Developer**   | React, Next.js, モダン UI デザイン     |
 
 ## Directory Structure
 
@@ -57,7 +72,7 @@ graph TD
     Root[ZERO_GRAVITY] --> Agent[.agent]
     Root --> Assets[assets]
     Root --> Projects[ZG_PROJECT]
-    
+
     Agent --> Rules[rules]
     Agent --> Workflows[workflows]
     Agent --> Templates[templates]
@@ -86,16 +101,32 @@ graph TD
 
 ## Getting Started
 
-このリポジトリは、新しいGA-Workspaceプロジェクトの **Source (雛形)** として機能します。
+このリポジトリは、新しい GA-Workspace プロジェクトの **Source (雛形)** として機能します。
 
-### 1. 新規プロジェクトの作成
+### 1. 特化型の選択 (Select Your Mode)
+
+目的に合ったブランチをチェックアウトしてスタートします。
+
+```bash
+# クローン
+git clone https://github.com/Sunwood-ai-labs/ZERO_GRAVITY.git
+cd ZERO_GRAVITY
+
+# [Webアプリを作る場合]
+git checkout feat/web-stack
+
+# [データ分析をする場合]
+git checkout feat/data-science
+```
+
+### 2. 新規プロジェクトの作成
 
 ```bash
 # Agentワークフローによる初期化
 /setup-ga-workspace
 ```
 
-### 2. 既存プロジェクトのGA-Workspace化
+### 2. 既存プロジェクトの GA-Workspace 化
 
 ```bash
 # 対象ディレクトリの変換
