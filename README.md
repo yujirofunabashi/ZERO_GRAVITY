@@ -82,6 +82,11 @@ ZERO_GRAVITY は、用途に合わせて最適化された「特化型ブラン�
 | `feat/iot-embedded`         | **IoT Engineer**     | ESP32, C++, MQTT, 組み込み開発         |
 | `feat/indie-hacker-mvp`     | **MVP Entrepreneur** | Next.js, 爆速開発, スピード優先        |
 | `feat/cli-tool`             | **Unix Philosopher** | Rust, Go, CLI ツール, Unix 哲学        |
+| `feat/algo-trading`         | **Quant Analyst**    | Python, バックテスト, リスク管理       |
+| `feat/web-crawler`          | **Data Collector**   | Playwright, スクレイピング, マナー     |
+| `feat/video-automation`     | **Video Engineer**   | FFmpeg, 自動編集, 字幕焼き付け         |
+| `feat/enterprise-java`      | **Enterprise SIer**  | Java, Spring Boot, 堅牢性, ログ        |
+| `feat/academic-research`    | **Professor**        | LaTeX, 論文執筆, 引用管理, 再現性      |
 
 ## Directory Structure
 
