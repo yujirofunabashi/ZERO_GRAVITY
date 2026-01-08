@@ -57,13 +57,21 @@ GA-Workspace は以下の原則に基づいて設計されています：
 ZERO_GRAVITY は、用途に合わせて最適化された「特化型ブランチ」を提供しています。
 ブランチを切り替えるだけで、専門家の一存（人格・ルール・ワークフロー）を瞬時にロードできます。
 
-| Branch Name         | Persona             | Focus Area                             |
-| ------------------- | ------------------- | -------------------------------------- |
-| `main`              | **General**         | 汎用的な開発基盤                       |
-| `feat/data-science` | **Data Analyst**    | Python, Pandas, 可視化, インサイト抽出 |
-| `feat/writer`       | **Editor in Chief** | テクニカルライティング, SEO, 記事構成  |
-| `feat/infra-sec`    | **Security Eng.**   | Terraform, Docker, 脆弱性監査, IaC     |
-| `feat/web-stack`    | **Web Developer**   | React, Next.js, モダン UI デザイン     |
+| Branch Name              | Persona              | Focus Area                            |
+| ------------------------ | -------------------- | ------------------------------------- |
+| Branch Name              | Persona              | Focus Area                            |
+| -------------            | ---------            | ------------                          |
+| `main`                   | **General**          | 汎用的な開発基盤                      |
+| `feat/web-stack`         | **Web Developer**    | React, Next.js, モダン UI デザイン    |
+| `feat/social-platform`   | **SNS Architect**    | DB 設計, N+1 対策, モバイルファースト |
+| `feat/saas-starter`      | **SaaS CTO**         | 決済(Stripe), 認証, テナント分離      |
+| `feat/browser-extension` | **Extension Hacker** | Manifest V3, Plasmo, 軽量化           |
+| `feat/mobile-app`        | **Mobile Engineer**  | React Native/Expo, オフライン対応     |
+| `feat/game-dev`          | **Game Creator**     | Phaser, ECS, ゲームデザイン           |
+| `feat/data-science`      | **Data Analyst**     | Python, Pandas, 可視化, インサイト    |
+| `feat/writer`            | **Editor in Chief**  | テクニカルライティング, SEO           |
+| `feat/infra-sec`         | **Security Eng.**    | Terraform, Docker, 脆弱性監査         |
+| `feat/education`         | **Mentor**           | 教育, クイズ, 思考誘導 (No Code)      |
 
 ## Directory Structure
 
