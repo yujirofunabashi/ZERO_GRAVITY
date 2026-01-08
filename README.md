@@ -49,7 +49,7 @@ GA-Workspace は以下の原則に基づいて設計されています：
 | **Setup & Core** | `/setup-ga-workspace`, `/create-repo-from-folder`, `/manage-agent-config`      |
 | **Development**  | `/create-feature`, `/bug-fix`, `/refactor-legacy`, `/build-app-simple`         |
 | **Quality**      | `/verify-code`, `/lint-check`, `/type-check`, `/run-tests`, `/security-scan`   |
-| **Release**      | `/create-release`, `/git-auto-commit`, `/generate-header-image`                |
+| **Deployment**   | `/create-release`, `/git-auto-commit`, `/generate-header-image`, `/fusion`     |
 | **Helper**       | `/create-rule`, `/create-workflow`, `/generate-readme`, `/generate-unit-tests` |
 
 ### Specialized Branches (Pro Modes)
